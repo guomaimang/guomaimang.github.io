@@ -16,27 +16,12 @@ import { useEffect, useState } from "react";
 const inter = Inter({ subsets: ["latin"] });
 
 export default function Home() {
-  const [rootUrl, setRootUrl] = useState("");
-  
-  useEffect(() => {
-    // 动态获取当前域名的根URL
-    const origin = window.location.origin;
-    setRootUrl(origin);
-  }, []);
-
   return (
     <main className={inter.className}>
       {/* <Meteors /> */}
       <ScrollArea className={`w-full h-full`}>
         <div className={`flex flex-col p-6 space-y-4 max-w-[620px] mx-auto`}>
-          <div className="mb-2 flex justify-between items-center">
-            <a
-              href={rootUrl}
-              className="inline-flex items-center space-x-1 text-sm text-primary hover:underline transition-colors"
-            >
-              <ArrowLeft className="h-4 w-4" />
-              <span>Back to Blog Home</span>
-            </a>
+          <div className="mb-2 flex justify-end items-center">
             <Link
               href="/cn"
               className="inline-flex items-center space-x-1 text-sm border rounded-md px-2 py-1 hover:bg-secondary/20 transition-colors"
@@ -61,18 +46,12 @@ export default function Home() {
 }
 
 function IntroSection() {
-  const [projectUrl, setProjectUrl] = useState("");
-
-  useEffect(() => {
-    // 动态获取当前域名的project路径
-    const origin = window.location.origin;
-    setProjectUrl(`${origin}/project`);
-  }, []);
-
   return (
     <div className={`flex flex-col items-center justify-center`}>
       <a 
-        href={projectUrl} 
+        href="https://github.com/guomaimang?tab=repositories"
+        target="_blank"
+        rel="noopener noreferrer"
         className="group relative w-full mb-4 overflow-hidden rounded-lg border shadow-md transition-all hover:shadow-xl"
       >
         <div className="absolute inset-0 bg-gradient-to-r from-indigo-500/20 via-purple-500/20 to-pink-500/20 opacity-70 group-hover:opacity-100 transition-opacity"></div>
@@ -103,7 +82,7 @@ function IntroSection() {
             <img
               width={80}
               height={80}
-              src="/myself/e9768a2ac59bb.jpg"
+              src="/e9768a2ac59bb.jpg"
               alt="avatar"
               className={`rounded-full w-20 h-20 object-cover`}
             />
@@ -139,7 +118,7 @@ function IntroSection() {
               <img
                 width={40}
                 height={40}
-                src="/myself/cert/0bca59a2487e4.png"
+                src="/cert/0bca59a2487e4.png"
                 alt="Certificate"
                 className="h-12 object-contain"
               />
@@ -153,7 +132,7 @@ function IntroSection() {
               <img
                 width={40}
                 height={40}
-                src="/myself/cert/LevelBeta.png"
+                src="/cert/LevelBeta.png"
                 alt="LevelBeta Certificate"
                 className="h-12 object-contain"
               />
@@ -167,7 +146,7 @@ function IntroSection() {
               <img
                 width={40}
                 height={40}
-                src="/myself/cert/776496addc1ce.png"
+                src="/cert/776496addc1ce.png"
                 alt="Certificate"
                 className="h-12 object-contain"
               />
@@ -181,7 +160,7 @@ function IntroSection() {
               <img
                 width={40}
                 height={40}
-                src="/myself/cert/776496addc1ce.png"
+                src="/cert/776496addc1ce.png"
                 alt="Certificate"
                 className="h-12 object-contain"
               />
@@ -195,7 +174,7 @@ function IntroSection() {
               <img
                 width={40}
                 height={40}
-                src="/myself/cert/c68a6d1546719.png"
+                src="/cert/c68a6d1546719.png"
                 alt="Certificate"
                 className="h-12 object-contain"
               />
@@ -209,7 +188,7 @@ function IntroSection() {
               <img
                 width={40}
                 height={40}
-                src="/myself/cert/49c7e482253e6.png"
+                src="/cert/49c7e482253e6.png"
                 alt="Certificate"
                 className="h-12 object-contain"
               />
@@ -223,7 +202,7 @@ function IntroSection() {
               <img
                 width={40}
                 height={40}
-                src="/myself/cert/1327a3d9d969f.png"
+                src="/cert/1327a3d9d969f.png"
                 alt="Certificate"
                 className="h-12 object-contain"
               />
@@ -300,7 +279,7 @@ function CampusSection() {
             <div className="flex items-center mb-2">
               <div className="flex-shrink-0 h-10 mr-4 flex items-center">
                 <img
-                  src={`/myself${campus.logo}`}
+                  src={campus.logo}
                   alt={`${campus.name} logo`}
                   className="h-full max-w-[150px] object-contain"
                 />
@@ -440,7 +419,7 @@ function WorkExperienceSection() {
           <div key={index} className="group flex items-center p-4 border rounded-lg hover:bg-secondary/20 transition-colors">
             <div className="flex-shrink-0 w-16 h-16 mr-4 flex items-center justify-center">
               <img
-                src={`/myself${exp.logo}`}
+                src={exp.logo}
                 alt={`${exp.company} logo`}
                 className="max-w-full max-h-full object-contain"
               />

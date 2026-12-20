@@ -1,6 +1,6 @@
-# HongShu's Blog
+# Hirsun's Portfolio
 
 - Home Page: https://guomaimang.github.io
-- For Chinese Mainland visitor: https://www.hanjiaming.com.cn
+- Legacy path: https://guomaimang.github.io/myself
 
-Use hirsun-vuepress-theme-hope-plus based on vuepress-theme-hope. 
+The site is built with Next.js from the `myself` directory and deployed to GitHub Pages.
