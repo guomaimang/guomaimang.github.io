@@ -91,7 +91,7 @@ function IntroSection() {
             <h1 className={`text-2xl font-semibold`}>Hirsun HAN (Jiaming)</h1>
             <WordPullUp
               className={`text-base md:text-left font-normal mt-1`}
-              words={"23 Y.o. / Hong Kong / CS & AI / CUHK"}
+              words={"24 Y.o. / Hong Kong / CS & AI / CUHK"}
             />
 
             <div className="flex flex-wrap mt-2 justify-center">
